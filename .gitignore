@@ -4,3 +4,4 @@ repos/
 .env
 *.log
 VIDEO_SCRIPT.md
+.gitignore
